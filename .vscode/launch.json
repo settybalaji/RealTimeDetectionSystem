@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "IDS: simulate + dashboard",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/main.py",
+      "args": ["--mode", "simulate", "--dashboard"],
+      "console": "integratedTerminal"
+    }
+  ]
+}

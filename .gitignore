@@ -1,0 +1,5 @@
+venv/
+__pycache__/
+*.pyc
+alerts.jsonl
+.DS_Store
